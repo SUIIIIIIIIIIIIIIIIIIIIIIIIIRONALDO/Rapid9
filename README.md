@@ -1,3 +1,1 @@
-# Rapid9
-You got a old phone lets say samsung from 2014 laggy we got the right thing for you it has play store firefox esr as the browser battery indicator problems with the settings or very laggy please tell me so i can publish a patch thanks also if you put on a computer there will be two cursors an will not be usable so please use on mobile bye!
-i have the link here https://drive.google.com/file/d/11VNtktsCUGCjG3bVqTfdsUuDxz7YorSL/view when you press download it may say cant scn may be harmful i am not popular i am a coder so i am not trying to put a bad file on your computer im just a small creator
+Rapid9 RELEASE CANCELLED FOR 10 DOWNLOADS AND GETTING HACKED I WILL FIX UNTIL FURTHER NOTICE PLEASE BE CAREFUL ON RAPID9 PLEASE
